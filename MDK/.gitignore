@@ -24,7 +24,6 @@ run/*
 # === Папка build (игнорируем всё, кроме jar и mcmeta) ===
 build/*
 !build/libs/
-!build/tmp/
 !build/resources/
 !build/downloadMCMeta/
 !build.gradle

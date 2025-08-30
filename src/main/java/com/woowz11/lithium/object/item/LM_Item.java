@@ -15,7 +15,7 @@ import java.util.List;
 
 public abstract class LM_Item {
     private static void LoadClasses(){
-        new TestItem();
+        new Chipcoin();
     }
 
     /* ======================================================== */

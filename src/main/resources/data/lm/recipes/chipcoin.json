@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"key": {
+		"R": { "item": "minecraft:redstone" },
+		"I": { "item": "minecraft:iron_nugget" },
+		"G": { "item": "minecraft:gold_nugget" },
+		"F": { "item": "minecraft:flint" }
+	},
+	"pattern": [
+		"RGR",
+		"IFI",
+		"RGR"
+	],
+	"result": {
+		"item": "lm:chipcoin",
+		"count": 4
+	}
+}

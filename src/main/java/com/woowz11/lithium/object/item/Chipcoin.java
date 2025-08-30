@@ -3,13 +3,13 @@ package com.woowz11.lithium.object.item;
 import net.minecraft.world.item.Item;
 import net.minecraftforge.registries.RegistryObject;
 
-public class TestItem extends LM_Item {
-    public static final String ID = "test_item";
+public class Chipcoin extends LM_Item {
+    public static final String ID = "chipcoin";
     public static RegistryObject<Item> Source;
 
-    protected TestItem(){ super(
+    protected Chipcoin(){ super(
             ID,
             Item.class,
-            new Item.Properties().stacksTo(16)
+            new Item.Properties()
     ); }
 }

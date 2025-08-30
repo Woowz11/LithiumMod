@@ -23,7 +23,6 @@ run/*
 # === Папка build ===
 build/*
 !build/libs/
-!build/resources/
 !build/downloadMCMeta/
 !build.gradle
 !settings.gradle

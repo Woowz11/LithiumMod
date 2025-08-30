@@ -1,13 +1,9 @@
 package com.woowz11.lithium.object.item;
 
-import net.minecraft.world.item.Item;
-import net.minecraftforge.registries.RegistryObject;
-
 public class TestItem extends LM_Item {
-    public static final String ID = "test_item";
-    public static RegistryObject<Item> Source;
+    public static final TestItem Source = new TestItem();
 
-    @Override public Item Create(){
-        return new Item(new Item.Properties().stacksTo(16));
+    private TestItem(){
+        super("test_item", new Properties().stacksTo(16));
     }
 }

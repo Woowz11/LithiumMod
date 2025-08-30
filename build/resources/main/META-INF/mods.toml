@@ -3,21 +3,21 @@ loaderVersion="[47,)"
 license="MIT"
 
 [[mods]]
-modId="lm"
+modId="li"
 version="0.0.0"
 displayName="Lithium Mod"
 authors="Woowz11"
 description=''''''
-logoFile="assets/lm/icon.png"
+logoFile="assets/li/icon.png"
 
-[[dependencies.lm]]
+[[dependencies.li]]
     modId="forge"
     mandatory=true
     versionRange="[47,)"
     ordering="NONE"
     side="BOTH"
 
-[[dependencies.lm]]
+[[dependencies.li]]
     modId="minecraft"
     mandatory=true
     versionRange="[1.20.1,1.21)"

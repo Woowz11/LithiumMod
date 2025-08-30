@@ -1,9 +1,35 @@
-out
+# === IDE файлы ===
 *.ipr
 *.iws
 *.iml
+.idea/
+*.class
 
-build
-.gradle
+# === Gradle ===
+.gradle/
+out/
 
-run
+# === Логи ===
+logs/
+*.log
+
+# === Папка run (игнорируем всё, кроме нужного) ===
+run/*
+!run/config/
+!run/resourcepacks/
+!run/saves/
+!run/screenshots/
+!run/options.txt
+
+# === Папка build (игнорируем всё, кроме jar и mcmeta) ===
+build/*
+!build/libs/
+!build/tmp/
+!build/resources/
+!build/downloadMCMeta/
+!build.gradle
+!settings.gradle
+
+# === ОС мусор ===
+.DS_Store
+Thumbs.db

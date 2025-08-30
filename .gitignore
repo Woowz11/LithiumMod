@@ -12,18 +12,17 @@ out/
 logs/
 *.log
 
-# === Папка run (игнорируем всё, кроме нужного) ===
+# === Папка run ===
 run/*
 !run/config/
+!run/mods/
 !run/resourcepacks/
-!run/saves/
 !run/screenshots/
 !run/options.txt
 
-# === Папка build (игнорируем всё, кроме jar и mcmeta) ===
+# === Папка build ===
 build/*
 !build/libs/
-!build/tmp/
 !build/resources/
 !build/downloadMCMeta/
 !build.gradle

@@ -30,3 +30,5 @@ build/*
 # === ОС мусор ===
 .DS_Store
 Thumbs.db
+
+!build/tmp/
